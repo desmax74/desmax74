@@ -15,7 +15,7 @@ I work at [RedHat](https://www.redhat.com) as a Principal Software Engineer in t
 - OpenSSF contributor
 - Formerly [Kie](http://kie.org) Cloud Team on RHPAM/RHDM/Kogito/Kiecloud SonataFlow Operators
 - Openshift/Kubernetes and Golang ans some Rust
-- Former Java User Group Sardegna and Google Developer Group member 
+- Formerly Java User Group Sardegna and Google Developer Group member 
 
 
 My conf [presentations](https://github.com/desmax74/presentations) over the years 
